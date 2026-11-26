@@ -6,7 +6,7 @@
 //  그 밖의 주소는 public 폴더의 파일(사이트 화면)을 그대로 보여줍니다.
 // ============================================================
 
-const STORES = ["coupang", "musinsa", "naver", "toss"];
+const STORES = ["coupang", "musinsa", "naver", "toss", "29cm"];
 const MAX_IMAGE_CHARS = 900000; // 사진(base64) 최대 길이, 약 650KB
 
 class HttpError extends Error {
